@@ -9,6 +9,7 @@
 import Foundation
 
 func customDebug() {
+    print("hello world")
     for i in 1..<10 {
         
     }
