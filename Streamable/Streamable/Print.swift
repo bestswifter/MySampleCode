@@ -55,3 +55,11 @@ func testCreateString() {
     print(string)
     print("")
 }
+
+func testCreateString1() {
+    print("测试通过结构体创建字符串并输出到屏幕")
+    let kt = Person(name: "kt", age: 21)
+    let string = String(kt)
+    print(string)
+    print("")
+}
